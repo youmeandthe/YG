@@ -8093,6 +8093,18 @@
     "zh_summary": "取消对鱼缸容量的限制,或者让你设定定制限制,如果那是你的事情。",
     "zh_title": "鱼缸能力"
   },
+  "1836307": {
+    "fingerprint": "d65f6fc1d1cf6cbfe1964ccc5c79e26afee64d26f315e8328ef85c12edbece2d",
+    "method": "argos",
+    "zh_summary": "",
+    "zh_title": "和谐之路"
+  },
+  "1838962": {
+    "fingerprint": "2924e15f8648d7f19b6b1d1874fdcdf227b0a8ee045091dbd8355b0e6e54786b",
+    "method": "argos",
+    "zh_summary": "在一个干净的游戏面板中,用农场状况、任务、天气和待办事宜提醒进行冷静的晨间简报。",
+    "zh_title": "农场助理-上午简报"
+  },
   "290653": {
     "fingerprint": "31221452a848b5f3fed847c8c9483bf8297de85f58c74fffac4c29f13a190457",
     "method": "argos",
