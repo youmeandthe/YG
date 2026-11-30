@@ -1974,10 +1974,10 @@
     "zh_title": "德国佐尔克文Name"
   },
   "1292803": {
-    "fingerprint": "ddff37565bd6352d8111142725ac969fa1f9dbb50c5724df1cab19318390d9d3",
+    "fingerprint": "d80b36706259eeeadf4bca66f91b050ceabbc54fbc84675905240c505c3d8298",
     "method": "argos",
-    "zh_summary": "用Minecraft所启发的设计来取代所有40个钓鱼瓶。",
-    "zh_title": "[CP] 克哈恩钓鱼"
+    "zh_summary": "将星露谷物语中所有40个钓鱼瓶替换为Minecraft启发设计.",
+    "zh_title": "[CP] 凯哈恩·鲍伯斯"
   },
   "1293916": {
     "fingerprint": "4a7bfaec7d6f94fc09fd4a2d7fdeaf348ad8d6fa3556c12272f02b1a20f52cfe",
@@ -3096,10 +3096,10 @@
     "zh_title": "[CP] Kehaan的电影剧场复制品"
   },
   "1381029": {
-    "fingerprint": "a6c93dfdd9f6983f533dda0015f542ed99e69e6591d74376a7706e06156e7f53",
+    "fingerprint": "2766005f68bdfd62a2e483c1a3a4054369212d916ea4114b9fa236a13876600b",
     "method": "argos",
-    "zh_summary": "添加一个完全可配置的专家规则集:更硬的社区中心捆绑,可伸缩的怪物HP/ATK,动态建筑成本,材料要求,以及房屋翻新价格。 所有东西都可以独立切换。",
-    "zh_title": "[CP] Dew 专家规则et"
+    "zh_summary": "增加了更硬的社区中心捆绑,可塑化的怪物难度,建筑成本增加,材料需求增加,房屋翻新价格也提高.",
+    "zh_title": "[CP] Dew 专家规则集"
   },
   "1382092": {
     "fingerprint": "9b097eeed6ed935e96056d318e8c090c3014fb1e4ed64efe99bd093e0df4419e",
@@ -3840,28 +3840,28 @@
     "zh_title": "垃圾桶可扩展相模垃圾箱潜水"
   },
   "1426287": {
-    "fingerprint": "188084aba15bbb88036566b6253a98b4ea84977dbffa9f8fc3424d17d981bd3a",
+    "fingerprint": "eeee7e127d79c686ce2230e38b5d251feef21d768743b9d28e5dca03708fad1b",
     "method": "argos",
-    "zh_summary": "加上了六种与\"齐季\"相接的心地松饼配方。 是从齐先生的\"胡桃房\"购买的,设计成可靠的后期食品替代品。",
-    "zh_title": "[CP] 克哈恩特制的\"红豆\""
+    "zh_summary": "加入6个新松饼配方,配有布夫,齐先生的胡桃室可提供.",
+    "zh_title": "[CP] Kehaan的特制马夫"
   },
   "1426394": {
-    "fingerprint": "4085e9dfefe06b3e934b896d4018dc973e9d9e22ff86833772282fb4c3640f9d",
+    "fingerprint": "edf61cee10c516e1a588b025281270fb0737cfc0bf869e3139ed9a64c994d6b4",
     "method": "argos",
-    "zh_summary": "添加了6个与\"齐季\"相接的面包糕饼配方。 从齐先生的\"胡桃室\"购买,设计成香草食品(共享特餐布,不堆放)的后期替代方案。",
-    "zh_title": "[CP] 克哈恩的特制饼干"
+    "zh_summary": "增加6个新饼干配布法,在齐先生的胡桃房里可以买到.",
+    "zh_title": "[CP] Kehaan的特制饼干"
   },
   "1426399": {
-    "fingerprint": "0d218a8cc0104d0c2fb245f936463e1b1aed4d3ea3ec168cb863bf7e8db5afd1",
+    "fingerprint": "2ec6e2c07bf0e1978a28807c5f52b208e822b588435db7d3be4964263c9319df",
     "method": "argos",
-    "zh_summary": "增加6个与\"齐季\"相通的丰富派菜谱. 后期游戏,以专业为主的食物为长会设计,并有专门的游戏.",
-    "zh_title": "[CP] Kehaan的特有派"
+    "zh_summary": "加入6个新派配料配布法,可到齐先生胡桃室内购买.",
+    "zh_title": "[CP] 基哈恩的特派"
   },
   "1426406": {
-    "fingerprint": "da90195e7909f4212d2fb179483c15fcd70af0e52dd4bf7de8134c4e06ae0368",
+    "fingerprint": "4b4e84059516c81fc3e9abc68e93387782e7169e4ad916a6a5e3565d12ab31c2",
     "method": "argos",
-    "zh_summary": "加上了六道餐厅式的意大利面料,与\"齐季\"相接而入;为长跑和地牢跑跑而设计的强壮而后进的餐.",
-    "zh_title": "[CP] 基哈恩的特意意大利面"
+    "zh_summary": "加入6个新意面食谱加布法,齐先生的胡桃室里有.",
+    "zh_title": "[CP] Kehaan的特意面条"
   },
   "1426674": {
     "fingerprint": "2c96cd77691018607ce4997d57ed9b9586ef5f5ec644156c2b095880bc765e11",
@@ -7008,39 +7008,39 @@
     "zh_title": "欧蕊 - 新定制 NPC"
   },
   "1627611": {
-    "fingerprint": "178e8cb5f28d01c12c37aace2d1e777531a27729ecbfc432439f648975b026af",
+    "fingerprint": "f04633cb81f344ddd617f74e669f69731ae0d02857f2ca1f9cfb6ce1c2614075",
     "method": "argos",
-    "zh_summary": "添加了6个与\"齐季通\"相通的面包食谱。 食谱是从齐先生的\"胡桃房\"购买的,设计为为香草食品的后期替代食品(共享特餐布,不堆放 ) 。",
-    "zh_title": "[CP] Kehaan 的特别面包"
+    "zh_summary": "增加6个新面包食谱,配有布法,可到齐先生胡桃室内购买.",
+    "zh_title": "[CP] 基哈恩的特别面包"
   },
   "1627618": {
-    "fingerprint": "2f9f1b3057f8d79803bb91433aa05089bb7f9150e585bbf39ea914837d8f44a7",
+    "fingerprint": "afa3b88d44bfbbdd091b45cd69b6caa5066b299453534b632da16a2de70cac05",
     "method": "argos",
-    "zh_summary": "添加了与Qi Seasoning相通的6个糖果配方。 配方是从Qi先生的胡桃房购买的,设计成强大的后期游戏用具(共享特餐布,不堆放 ) 。",
-    "zh_title": "[CP] 基哈恩的特制糖果"
+    "zh_summary": "加入6个新糖果配料配布法,可到齐先生胡桃室买到.",
+    "zh_title": "[CP] 基哈恩的特别糖果"
   },
   "1627619": {
-    "fingerprint": "39deb7e5ddbf316ae295c65d8098070db14cc22a2c7783b534ea28ea8c41626f",
+    "fingerprint": "25d74fc9f21cb787dac61badfc0809dd8869c3609db65c91cd5b1f885d75567f",
     "method": "argos",
-    "zh_summary": "添加了与Qi Seasoning相通的6个冷冻甜点配方。 配方是从Qi先生的胡桃室购买的,设计为刷新后期通用食品(共享特餐布,不堆放 ) 。",
-    "zh_title": "[CP] Kehaan的特制冻药"
+    "zh_summary": "增加6个新冷冻甜点配方,配有布法,齐先生的胡桃室可提供.",
+    "zh_title": "[CP] Kehaan 的特殊冻药"
   },
   "1627622": {
-    "fingerprint": "4b6da55e317bb28b005474f871bf5f06a6b6db21961d57c6abf4d74e8a8543a9",
+    "fingerprint": "15bf9cbf0a4489ff0c4c45016e48052347bc2de3b148bb68b56a6a75f55b547e",
     "method": "argos",
-    "zh_summary": "添加了六道与齐季通相通的以米为原料的食谱。 食谱是从齐先生的胡桃房购买的,设计为平衡的后期餐食(共享特餐布,不堆放 ) 。",
-    "zh_title": "[CP] 克哈恩的特有稻米盘"
+    "zh_summary": "增加6个新米菜配布法,齐先生胡桃室可提供.",
+    "zh_title": "[CP] 基哈恩的特制大米"
   },
   "1627623": {
-    "fingerprint": "080add719b9d32a34adbff15a94481154ade6af825a6d4f3513ef9d6227df6ff",
+    "fingerprint": "e7e12e586c64b845a156c8949b8869f084aa6f73457307e8f218cf4818804a49",
     "method": "argos",
-    "zh_summary": "添加了与\"齐季\"相接的6个心地三明治配方。 配方是从齐先生的\"胡桃房\"购买的,设计为便携式后期餐(共享特餐布,不堆放).",
-    "zh_title": "[CP] Kehaan的特制三明治"
+    "zh_summary": "加入6个新三明治配布法,在齐先生的胡桃房里可以买到.",
+    "zh_title": "[CP] 凯哈恩的特制三明治"
   },
   "1627624": {
-    "fingerprint": "1a40b029714c70dd7bf44df85688d092a7e0f4834a12004b01d68aa97687e24a",
+    "fingerprint": "6b5518c74cb7964c5a1cba7e29290df329cf77cc7d5aad8696f6b47cfd991159",
     "method": "argos",
-    "zh_summary": "加上了6种配给齐季生的营养汤食谱。 配方是从齐先生的胡桃房购买的,并设计为防御性晚会用餐(共享特餐布,不堆放 ) 。",
+    "zh_summary": "增加六种新汤食谱,配以布法,齐先生胡桃房内有.",
     "zh_title": "[CP] Kehaan的特效汤"
   },
   "1629534": {
@@ -7907,6 +7907,12 @@
     "zh_summary": "用你的剑打石头或树:农民用你的背包上的小斧头或斧头,然后直接开关回来.",
     "zh_title": "自动工具交换返回( R)"
   },
+  "1766314": {
+    "fingerprint": "07a17de304567dee86525d432f22561bea81de64071977f39f85ea531f965968",
+    "method": "argos",
+    "zh_summary": "曾经想要在 星露谷物语 中保留一个真实的日记或每日待办事宜列表 ? 此模式添加了功能齐全的可写书和笔记, 并带有精美的动画页面 。 ( 控制器支持)",
+    "zh_title": "可写书和注释"
+  },
   "1766353": {
     "fingerprint": "403af89225c2ebf61d6ee87395e59eb8c6cff61abf76fc409a659bf697c16fb7",
     "method": "argos",
@@ -8104,6 +8110,12 @@
     "method": "argos",
     "zh_summary": "在一个干净的游戏面板中,用农场状况、任务、天气和待办事宜提醒进行冷静的晨间简报。",
     "zh_title": "农场助理-上午简报"
+  },
+  "1841334": {
+    "fingerprint": "79b7284fd08b5c5ff39d5340c3b9d116344f2364c0e4cb9a53acaf32267813b3",
+    "method": "argos",
+    "zh_summary": "将每个农场日都变成一个简短,舒适的故事. 与K一起读你的日记,与P一起切换到干净的明信片页面,并保持你农场的记忆而不改变游戏. QQ:K   ,P  .",
+    "zh_title": "日记——你的农场,日复一日"
   },
   "290653": {
     "fingerprint": "31221452a848b5f3fed847c8c9483bf8297de85f58c74fffac4c29f13a190457",
