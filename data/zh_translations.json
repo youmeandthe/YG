@@ -2742,27 +2742,27 @@
     "zh_title": "[CP] 美人鱼的呼唤"
   },
   "1361259": {
-    "fingerprint": "55a24ed327097ef7cde87985d0d5419b59f8e7a54fff523dca207aab0008dba6",
+    "fingerprint": "13c597b0f0f3a07792bfcd1096bf99a57e5e21df880bcadd12ac2a6271695489",
     "method": "argos",
-    "zh_summary": "加上了10个国际菜肴,从寿司和咖喱到花粉和火柴蛋糕,让你的厨房尝到世界的滋味.",
-    "zh_title": "[CP] 基哈恩的全球盛会"
+    "zh_summary": "利用现有配料,将10种新的国际启发菜肴添加到星露谷物语.",
+    "zh_title": "[CP] 凯汉的全球盛宴"
   },
   "1361260": {
-    "fingerprint": "8eb5641099211fb73706caa581e1672b08f7c1907bc4add752eb15ff7d43516d",
+    "fingerprint": "c944cd13cbfca43c42508588544787ca54250215e95754e6b8a91b736d2670d5",
     "method": "argos",
-    "zh_summary": "带来10个新的小吃和街上食品食谱,如面条,花花,和被炸的被咬等,灵感来自节日与快被咬到山谷周围.",
-    "zh_title": "[CP] Kehaan的街头食品"
+    "zh_summary": "",
+    "zh_title": "[CP] 基哈恩的街头食品"
   },
   "1361261": {
-    "fingerprint": "5adead43552555026a6b2cab458ec938acef7696edf0a7d71d6a3bcad2ee050a",
+    "fingerprint": "bb430b7d81b7e20a98cae495949c0a8c409b23170d8bee7d4142021941ea55c3",
     "method": "argos",
-    "zh_summary": "引入了十种温暖,家用菜肴,如炖菜,汤等,并配有馅饼,用熟悉的星珠配料做成的心地餐.",
-    "zh_title": "[CP] 凯汉的心意安慰"
+    "zh_summary": "利用现有配料,将10种新的舒适食品配方添加到星露谷物语.",
+    "zh_title": "[CP] 基哈恩的心意安慰"
   },
   "1361262": {
-    "fingerprint": "b8c4c5593428a30745eda25e7893508c59a80ed159a702cf969c7212187a2f2e",
+    "fingerprint": "1349308a0fbeae8860e535bfadddf6e87cbde252eb1843af6f705112b88622c0",
     "method": "argos",
-    "zh_summary": "将10个新的甜点食谱,如蛋糕,馅饼,和糕点添加到 星露谷物语 上,每份配有现有的配料来进行更甜的烹饪体验.",
+    "zh_summary": "使用现有配料将10个新的甜点配方添加到星露谷物语.",
     "zh_title": "[CP] 基哈恩的甜面包"
   },
   "1361377": {
@@ -3018,10 +3018,10 @@
     "zh_title": "风效应的现实条件"
   },
   "1379615": {
-    "fingerprint": "f3bdb948ce433afcf76e6771558153795e3bb65d2def2e65a22249bab1dfc56f",
+    "fingerprint": "5268c73f1fb5c81ead8c834483c8fa99a58e8021899aa9d193c15cc95c830e5c",
     "method": "argos",
-    "zh_summary": "在星露谷物语上添加了6个新的热液和友好型冰淇淋,在Alex的\"冰激凌站\"上配有烹饪食谱和可选的可用性。 每一种口味都反映了谷地的面积、作物或季节。",
-    "zh_title": "[CP] 基哈恩的\"冰雪花\""
+    "zh_summary": "将6个新的冰淇淋、凝胶和吸虫食谱添加到 星露谷物语 , 也见于Alex的冰冻摊。",
+    "zh_title": "[CP] 凯哈恩的冰凝乳园"
   },
   "1379628": {
     "fingerprint": "9ac7639f49a88843c5334ff38c571ac2b444ba66175acb893221ea9e8b6d5859",
@@ -3162,28 +3162,28 @@
     "zh_title": "A Crocs- Inspired 星露谷物语 经验"
   },
   "1386632": {
-    "fingerprint": "cc10e52a1307c7056121f8f325204cb4c9b008425dfe824f67017df3ee45dd86",
+    "fingerprint": "f2fd865b479acff282430cec3728f05b1c4978e5c17d926406ef4d88f5502fa8",
     "method": "argos",
-    "zh_summary": "将6个新的舒适汤配方添加到 星露谷物语 中,每份配有现有的农场配料来做,用于温暖而心地吃.",
-    "zh_title": "[CP] 基哈恩的汤选"
+    "zh_summary": "利用现有配料,将6种新汤食谱加入星露谷物语.",
+    "zh_title": "[CP] Kehaan 的汤选"
   },
   "1386633": {
-    "fingerprint": "a69af88557f7184d75fcf5a4b795b25aa49ec21cee4a789dc7172b263c076f7f",
+    "fingerprint": "868e1b38133fb90b2963aba8d7d1a0b77e5d2611022432fcf06c9901d9bd2dfa",
     "method": "argos",
-    "zh_summary": "在星露谷物语上添加了6个新的甜点配方,由现有的配方来制作,以获得更丰富的甜点体验.",
-    "zh_title": "[CP] Kehaan 的甜点"
+    "zh_summary": "利用现有配方,将6种新糖果和糖果配方添加到星露谷物语.",
+    "zh_title": "[CP] 基哈恩的甜点"
   },
   "1386634": {
-    "fingerprint": "c26c1bb8d558b03d36062c657a22ffd56e70e44926094c4e22518ec405d31947",
+    "fingerprint": "38f7f2a5076feac011f4aee99e878d39d8615913c12edf73722aa7e152158917",
     "method": "argos",
-    "zh_summary": "在星露谷物语中增加6个以蔬菜为原料的新菜肴,每个菜肴都用已成的作物来做新鲜而有心的饭.",
-    "zh_title": "[CP] 克汉的\"菜地快餐\""
+    "zh_summary": "使用现有配料,将6种新的蔬菜菜肴加入星露谷物语.",
+    "zh_title": "[CP] 基哈恩的蔬菜盛宴"
   },
   "1386635": {
-    "fingerprint": "9fcfae49ae4af5f0754759e5d22115426b17acd3071989153a487676a02eaa26",
+    "fingerprint": "17ba5ca2c55c413ca4ce5f54748f9afe014281a110e3edd1bc606ef77e56235a",
     "method": "argos",
-    "zh_summary": "在星露谷物语上添加了6个新的热带主题菜肴,这些菜肴都是用现有的岛和农场配料来制作的,用于阳光明媚的烹饪曲折.",
-    "zh_title": "[CP] Kehaan 的热带平原"
+    "zh_summary": "利用现有配料,将6种新的热带启发菜肴加入星露谷物语.",
+    "zh_title": "[CP] Kehaan 热带平原"
   },
   "1386657": {
     "fingerprint": "357b4ff098f08fec8f6a836cce97b4ed281f37d72fb4da18e4ddb1c3ab5d4ef0",
@@ -3360,34 +3360,34 @@
     "zh_title": "肉桂咖啡厅"
   },
   "1400372": {
-    "fingerprint": "cc8afb2a0d87ea3cf680ff5572baf08e514257e2885cde70a4662682c9fb68a0",
+    "fingerprint": "1cf6523885f14a44c465189d238bdf218bf34ac79648c2be963c20720b5d7da0",
     "method": "argos",
-    "zh_summary": "在 星露谷物语 上添加了6个新生锈的乡村式舒适菜肴,全部由现有的农场配料来制作,用于温暖,家用曲折.",
-    "zh_title": "[CP] 基哈恩的乡村舒适"
+    "zh_summary": "利用现有配料,将6种新型乡村菜肴加入星露谷物语.",
+    "zh_title": "[CP] 基哈恩的国家舒适"
   },
   "1400375": {
-    "fingerprint": "4b28fd3dae3c759e8b4386ec5032c90c0e6e4b5fb52767a027aca266ccfd9cfa",
+    "fingerprint": "e8a1e5da953f0d5bd7166b56ec6b23c62c0bf531d704be33604da8bb9be3d6ee",
     "method": "argos",
-    "zh_summary": "在星露谷物语上添加了6个新的Hoagie风格的三明治食谱,全部由现有的农场和岛屿配料来制作,以作心地手持曲折.",
-    "zh_title": "[CP] 基哈恩的\"霍吉·黑文\""
+    "zh_summary": "利用现有配料在星露谷物语中添加6种新的豪吉食谱.",
+    "zh_title": "[CP] 基哈恩的霍吉·黑文"
   },
   "1400377": {
-    "fingerprint": "ce4449dfccff5f54807480b4be97e1070c56da86dfa14193dc75f2eb69821c1a",
+    "fingerprint": "0c0f5a6cb634ed68fde22825cda832cb401ef16db2fa02b800f5879957a758aa",
     "method": "argos",
-    "zh_summary": "在 星露谷物语 上增加6个新的家用型舒适盘, 都用现有的农场配料来制作,",
-    "zh_title": "[CP] Kehaan 的家用餐具"
+    "zh_summary": "利用现有配料,将6种新式家用菜加入星露谷物语.",
+    "zh_title": "[CP] Kehaan 的家用餐点"
   },
   "1400380": {
-    "fingerprint": "3df00fb0d19a0d123da32a6a380cef9e6825395f5efcac42acc5612aadcc6e5c",
+    "fingerprint": "8ded0478ed48eb46424b0df479c96d731a3dae7110731995d3b9d27ec61b1022",
     "method": "argos",
-    "zh_summary": "在星露谷物语上添加了6个新的生锈面包糕点配方,这些配方都是用现成的农场配料来制作的,用于新鲜烤熟的乡村曲折.",
-    "zh_title": "[CP] 克哈恩的鲁斯克贝克"
+    "zh_summary": "使用现有配料,将6个新面包和其他烘焙商品添加到星露谷物语.",
+    "zh_title": "[CP] Kehaan的鲁斯特贝克"
   },
   "1400384": {
-    "fingerprint": "f85b9b225337aff72c43dedcf79020fb6f8b99edc9e90b87e89651b71a2a455d",
+    "fingerprint": "0822bb62f1aad1475a348b56b1d55e7a5d9d283fde1962fa0f357d561c521b71",
     "method": "argos",
-    "zh_summary": "在 星露谷物语 上添加了六道新的辣-主题菜肴,全部由活泼的烹饪曲折而来的现有配料来制作.",
-    "zh_title": "[CP] 克汉的辣厨房"
+    "zh_summary": "利用现有配料将6个新辣菜加入星露谷物语.",
+    "zh_title": "[CP] 基哈恩的辣厨房"
   },
   "1401031": {
     "fingerprint": "ad17a08e97c69c4b67979b989f930360707c61a99bb31b67b25a84eb8b03aaee",
@@ -6348,10 +6348,10 @@
     "zh_title": "缺少收藏项"
   },
   "1582173": {
-    "fingerprint": "e5ad42e69e62b3ac105e6056050c01bbaff66306640e9abada1c67ba6c815751",
+    "fingerprint": "d9bedc9fc3eb8f5d19391cf4f91615fb39a8759e8a7a7741df3ded38e88f451c",
     "method": "argos",
-    "zh_summary": "在 星露谷物语 上添加了6个新的口味舒适的餐具,全部由现有的农场配料来制作,用于舒适的乳制品填充曲折.",
-    "zh_title": "[CP] Kehaan 的狡猾厨房"
+    "zh_summary": "利用现有配料,将6种新的基于奶酪的菜肴添加到星露谷物语.",
+    "zh_title": "[CP] 基哈恩的诡异厨房"
   },
   "1582175": {
     "fingerprint": "c5ba35e0ca9d5075b3dc5fcbe7cfcf659f095a3a14e3ab37695ff7f380919e7d",
@@ -8116,6 +8116,18 @@
     "method": "argos",
     "zh_summary": "将每个农场日都变成一个简短,舒适的故事. 与K一起读你的日记,与P一起切换到干净的明信片页面,并保持你农场的记忆而不改变游戏. QQ:K   ,P  .",
     "zh_title": "日记——你的农场,日复一日"
+  },
+  "1842541": {
+    "fingerprint": "5ee76db81bf9a4772d955307f1fac296e13f0db7e84d04d74ecc1530bb88bec8",
+    "method": "argos",
+    "zh_summary": "鱼陷阱像蟹锅一样工作,但不像甲壳类动物,而是捕捉它们被放置位置的普通鱼,在水中设置一个,装上鱼饵,第二天检查.",
+    "zh_title": "鱼陷阱"
+  },
+  "1843596": {
+    "fingerprint": "24aa90a64db344562bf1c7d82beb74553067ed73ea0e2b06046c38b441beb9ff",
+    "method": "argos",
+    "zh_summary": "珍珠鱼是一种扩张型的mod,它向星ew添加了18+新鱼,以及许多追求和字母,它完全平衡,与许多mod兼容.",
+    "zh_title": "珍珠鱼"
   },
   "290653": {
     "fingerprint": "31221452a848b5f3fed847c8c9483bf8297de85f58c74fffac4c29f13a190457",
