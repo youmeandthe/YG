@@ -8135,6 +8135,36 @@
     "zh_summary": "一个鹈鹕镇mod的西班牙语翻译,它需要原始的基调mod才能使翻译发挥扩展功能.",
     "zh_title": "佩利卡诺人民法院"
   },
+  "1859509": {
+    "fingerprint": "ce5e26c988bab0e6519be2e9bb36c5fac3f6fdce028b8eb6d71adcebf63983da",
+    "method": "argos",
+    "zh_summary": "作物的销售额增加25%,一个简单的Content Patcher包,以获得更大的农场利润.",
+    "zh_title": "丰收"
+  },
+  "1859560": {
+    "fingerprint": "8b352e5d952fa03964333b11a094a39b6eb3be865355939557a2bd98b88e57a6",
+    "method": "argos",
+    "zh_summary": "作物生长于春,夏,秋等地,因此季节变化后不会死.",
+    "zh_title": "季节性作物证明"
+  },
+  "1859563": {
+    "fingerprint": "8b47c0b69b464cd1f43d643f8105f6a4eccc3199d110bbd147e4e2dc31b33fa3",
+    "method": "argos",
+    "zh_summary": "皮尔总店的所有东西都收了25%",
+    "zh_title": "皮埃尔出售"
+  },
+  "1859567": {
+    "fingerprint": "44a2fa08df43acf0ec3d9752c460581ff8c12e1c35a51c18083e137c8e26ead4",
+    "method": "argos",
+    "zh_summary": "Robin的农用建筑耗资有一半的黄金,库房,谷仓,棚房,仓房等.",
+    "zh_title": "半价建筑物"
+  },
+  "1859571": {
+    "fingerprint": "0f33362da615415f0cef39d868d5538f4949b2fc20ba07fbe6206b0ede03c082",
+    "method": "argos",
+    "zh_summary": "在Pierre的店里买洒水器、优质洒水器和碘喷水器。",
+    "zh_title": "皮埃尔卖出喷出物"
+  },
   "290653": {
     "fingerprint": "31221452a848b5f3fed847c8c9483bf8297de85f58c74fffac4c29f13a190457",
     "method": "argos",
