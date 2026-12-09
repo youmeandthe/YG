@@ -8021,6 +8021,18 @@
     "zh_summary": "为更强大的早期和晚期游戏,将所有剑伤增加3x.",
     "zh_title": "高剑损伤(HSD)"
   },
+  "1794553": {
+    "fingerprint": "2cb41aee98ef8e778e22ee72889be751f66bd5ffb3b4773efdeb9e507a7da76e",
+    "method": "argos",
+    "zh_summary": "取一个项目, 选择一个更硬的, 并旋转方向盘。 胜利和它会升级, 丢失和燃烧, 胜利效果和多人聊天通知 。",
+    "zh_title": "升级器"
+  },
+  "1795047": {
+    "fingerprint": "a391286a6ff6587d4d46d6a069d3c6980871e1a768be59f597030ce330cfa1ed",
+    "method": "argos",
+    "zh_summary": "星滴沙隆下方的赌场:21:00,德克萨斯州与村民们握着',插槽,轮盘,鸡赛,骰子,高低,一轮财富和夜乐.",
+    "zh_title": "星空赌场"
+  },
   "1796336": {
     "fingerprint": "cca8352506adc206f7999b39592692b351fe3c6ced4178f2018c315acfaa2935",
     "method": "argos",
@@ -8136,34 +8148,34 @@
     "zh_title": "佩利卡诺人民法院"
   },
   "1859509": {
-    "fingerprint": "ce5e26c988bab0e6519be2e9bb36c5fac3f6fdce028b8eb6d71adcebf63983da",
+    "fingerprint": "8ed366a622068f58243b33a7f43d18a1c130268ebcc602240bb4107fe8cc5a46",
     "method": "argos",
-    "zh_summary": "作物的销售额增加25%,一个简单的Content Patcher包,以获得更大的农场利润.",
+    "zh_summary": "",
     "zh_title": "丰收"
   },
   "1859560": {
-    "fingerprint": "8b352e5d952fa03964333b11a094a39b6eb3be865355939557a2bd98b88e57a6",
+    "fingerprint": "babbd0472f402f05fcaa256f1a3b383d28fdf5b5f53cc43ddfc8f1e89c6940fb",
     "method": "argos",
-    "zh_summary": "作物生长于春,夏,秋等地,因此季节变化后不会死.",
-    "zh_title": "季节性作物证明"
+    "zh_summary": "不再有枯稼:作物生长于春,夏,秋季,因此在季节变化时不会死. 星露谷物语 Content Patcher mod.",
+    "zh_title": "季节证明作物"
   },
   "1859563": {
-    "fingerprint": "8b47c0b69b464cd1f43d643f8105f6a4eccc3199d110bbd147e4e2dc31b33fa3",
+    "fingerprint": "7cc31f597ce57c5e06799a42c547920d6e930be329257d3d635ed0e38ce4954c",
     "method": "argos",
-    "zh_summary": "皮尔总店的所有东西都收了25%",
+    "zh_summary": "",
     "zh_title": "皮埃尔出售"
   },
   "1859567": {
-    "fingerprint": "44a2fa08df43acf0ec3d9752c460581ff8c12e1c35a51c18083e137c8e26ead4",
+    "fingerprint": "058252a0d70520022e1982b43e00af93ccde8a739732f729757505447faa9b1c",
     "method": "argos",
-    "zh_summary": "Robin的农用建筑耗资有一半的黄金,库房,谷仓,棚房,仓房等.",
+    "zh_summary": "廉价建筑:罗宾的农用建筑在星露谷物语中耗资一半黄金. 库,仓,棚,仓等. Content Patcher mod.",
     "zh_title": "半价建筑物"
   },
   "1859571": {
-    "fingerprint": "0f33362da615415f0cef39d868d5538f4949b2fc20ba07fbe6206b0ede03c082",
+    "fingerprint": "1072c421c8e3fbd24a6907344b87c24ff1a33fd6a5eaa298edbf1dd575eb4ec4",
     "method": "argos",
-    "zh_summary": "在Pierre的店里买洒水器、优质洒水器和碘喷水器。",
-    "zh_title": "皮埃尔卖出喷出物"
+    "zh_summary": "",
+    "zh_title": "皮埃尔·塞尔斯喷泉"
   },
   "290653": {
     "fingerprint": "31221452a848b5f3fed847c8c9483bf8297de85f58c74fffac4c29f13a190457",
