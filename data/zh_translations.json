@@ -8177,6 +8177,24 @@
     "zh_summary": "",
     "zh_title": "皮埃尔·塞尔斯喷泉"
   },
+  "1863744": {
+    "fingerprint": "f93a6d5c25b7cdc5b061ba1e5331d86e10a365863a86a7531310ba473cb4475f",
+    "method": "argos",
+    "zh_summary": "翻译出游戏的德文译出并改进了已译出的内容.",
+    "zh_title": "更多德国纹理"
+  },
+  "1864322": {
+    "fingerprint": "2b28a696f74bf99b46ee9cf05d2d535418874afe932544e510f76a2390fb6f5c",
+    "method": "argos",
+    "zh_summary": "用475个神奇的学校 和两个可制作的稻草人来装修你的农舍 以1×分大小",
+    "zh_title": "Wandwood: 巫师学校装饰"
+  },
+  "1865050": {
+    "fingerprint": "7223e1af904a01001c2c6c62bb55fd004fccc3079a7d3510993bf8b1583a4952",
+    "method": "argos",
+    "zh_summary": "让你看到一个被徘徊的物件的当前设备对应器,并通过按钮按键快速互换.",
+    "zh_title": "比较和交换设备"
+  },
   "290653": {
     "fingerprint": "31221452a848b5f3fed847c8c9483bf8297de85f58c74fffac4c29f13a190457",
     "method": "argos",
