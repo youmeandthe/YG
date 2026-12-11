@@ -8195,6 +8195,60 @@
     "zh_summary": "让你看到一个被徘徊的物件的当前设备对应器,并通过按钮按键快速互换.",
     "zh_title": "比较和交换设备"
   },
+  "1865874": {
+    "fingerprint": "101b1ecc5883d93e7fb7cfa4bc8f36a2569d2ae788d81758b601cb67ce5d353f",
+    "method": "argos",
+    "zh_summary": "雨风图案 雾露 pu pu 堆叶 新水和熔岩等,随季节变化.",
+    "zh_title": "JP 的碎片在空气中"
+  },
+  "1865901": {
+    "fingerprint": "cedf0f438c92bba3f86077b221a67aa005d155c83b4eb18f603ff427ad3dbf51",
+    "method": "argos",
+    "zh_summary": "它跳过一些在测试mods或创建GIF时反复出现的交互,并在某些情况下在低端PC上提高性能.",
+    "zh_title": "JP 工具袋"
+  },
+  "1865909": {
+    "fingerprint": "66e1ba939fa6eff1c9efbd0b26b473c1142e72ab3667d25dc78cb22b24ae27e6",
+    "method": "argos",
+    "zh_summary": "产生任何游戏中的对象,无论它是否来自一个mod,明确识别并组织成组.",
+    "zh_title": "JP 项目Spawner - 闪光项目"
+  },
+  "1865920": {
+    "fingerprint": "adaf671385346257643bcf3a250074ad0df26743b8cefc5176366ee2d852f248",
+    "method": "argos",
+    "zh_summary": "在任何地点,无论何时,从游戏或Mods中产生任何怪物.",
+    "zh_title": "JP 的怪物喷雾器 - 喷雾器"
+  },
+  "1865936": {
+    "fingerprint": "1a40a04c3f626c2d4b86f15ca8f2f479d3171246af82b255c066a21005aaae22",
+    "method": "argos",
+    "zh_summary": "创造有独特风格、特技、不同车型和更多车型的音轨! 让你的创造力在这个模式中狂奔,以传递时间。",
+    "zh_title": "JP 的RC 车谷"
+  },
+  "1865941": {
+    "fingerprint": "e1b14108194cd8bdae1ea08a58f126f645ae83cbf160370cb6ff509d8c211b90",
+    "method": "argos",
+    "zh_summary": "添加一个完全自定义的练习假人,以便测试武器,效果等.",
+    "zh_title": "JP的武器 - 练习 哑巴 - 训练目标"
+  },
+  "1865947": {
+    "fingerprint": "f8eeec5f5ec8a511b00e51b9f50731f3d752675f766719bb56b502b19a5a23b8",
+    "method": "argos",
+    "zh_summary": "增加新品,武器变形为5种不同的,每个都有自己独特的能力,级别进步,还有更多!",
+    "zh_title": "JP的武器 - 魔法武器 - 1个武器中的5个"
+  },
+  "1865956": {
+    "fingerprint": "cdf75c8ff8a29bebc2bf3788500ecadddf25c4fbbf133952f9643b9f4a40f7da",
+    "method": "argos",
+    "zh_summary": "增加一种具有进化力和能力的新武器,让你召唤盟军的怪物来帮助你作战.",
+    "zh_title": "JP 武器 - 调用人员 - 调用人员类别"
+  },
+  "1866423": {
+    "fingerprint": "494df9a60d993f7d794f759f6e07b0c4b761cfddae2c5fc3bdaa521d0d9c89be",
+    "method": "argos",
+    "zh_summary": "Krobus扩展是Krobus和\"巫师\"的小型扩展模式,它增加了200+跨Krobus和\"巫师\"的对话线,以及12个新的追求,9个心脏事件,以及许多信件!",
+    "zh_title": "Krobus 扩展"
+  },
   "290653": {
     "fingerprint": "31221452a848b5f3fed847c8c9483bf8297de85f58c74fffac4c29f13a190457",
     "method": "argos",
