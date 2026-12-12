@@ -8201,6 +8201,18 @@
     "zh_summary": "雨风图案 雾露 pu pu 堆叶 新水和熔岩等,随季节变化.",
     "zh_title": "JP 的碎片在空气中"
   },
+  "1865894": {
+    "fingerprint": "835d2db4a009277b8b53a2171dec796b0e27d2d8e1f29adaba16274ac9bfabc6",
+    "method": "argos",
+    "zh_summary": "现在风潮会把草木,水,其他东西移开!",
+    "zh_title": "JP的碎片在空气中——风"
+  },
+  "1865896": {
+    "fingerprint": "dcb6e8a33f204c3c6b6c9fe947433748dc3ee4db215b0bc80319489c1e79bece",
+    "method": "argos",
+    "zh_summary": "提高NPC的行走速度,或者让他们传送到目的地,通过玩家和物体,等等.",
+    "zh_title": "JP 更快的 NPC 计划"
+  },
   "1865901": {
     "fingerprint": "cedf0f438c92bba3f86077b221a67aa005d155c83b4eb18f603ff427ad3dbf51",
     "method": "argos",
@@ -8248,6 +8260,12 @@
     "method": "argos",
     "zh_summary": "Krobus扩展是Krobus和\"巫师\"的小型扩展模式,它增加了200+跨Krobus和\"巫师\"的对话线,以及12个新的追求,9个心脏事件,以及许多信件!",
     "zh_title": "Krobus 扩展"
+  },
+  "1868461": {
+    "fingerprint": "0fea7482e2eaa6bd41f0eb780d5bfa6faf870a162ef66f1100dcc12d01294eec",
+    "method": "argos",
+    "zh_summary": "让你在茶馆里泡茶,在咖啡厂里泡咖啡。让你在商店里任意购买。",
+    "zh_title": "功能茶类"
   },
   "290653": {
     "fingerprint": "31221452a848b5f3fed847c8c9483bf8297de85f58c74fffac4c29f13a190457",
