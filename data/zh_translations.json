@@ -5484,9 +5484,9 @@
     "zh_title": "[AT] 基哈恩栅栏重彩"
   },
   "1520016": {
-    "fingerprint": "000c4c638025051e1c274a2e5225670e9d6939ec2abf7c9d5138118ea0519d45",
+    "fingerprint": "f56ce78c49c66b2407029758200001b269807128d25ad567fa7aff7fefa1c689",
     "method": "argos",
-    "zh_summary": "扩展的普法尔鱼通过在游戏中引入10种新的普法尔鱼品种,将全新的普法尔鱼变种带到星露谷物语.",
+    "zh_summary": "",
     "zh_title": "扩展的普法鱼"
   },
   "1521367": {
@@ -7834,6 +7834,12 @@
     "method": "argos",
     "zh_summary": "包括50个以罗罗曼尼奇为主题的家具件+壁纸和地板",
     "zh_title": "洛罗曼尼式家具"
+  },
+  "1757396": {
+    "fingerprint": "e5cb900d2054241b3a78c9e86c3bc279d8a5eecc0e878379f9ea5f2e04528cb4",
+    "method": "argos",
+    "zh_summary": "近音聊天为 星露谷物语 co-op. 与你附近的农民交谈,没有Discord或外部语音服务器.",
+    "zh_title": "近声聊天"
   },
   "1757421": {
     "fingerprint": "e4fed446ec1d00eb22eac6ef6c622331e8767b1b5f677373c33100cdbc55abfc",
