@@ -8153,6 +8153,12 @@
     "zh_summary": "一个鹈鹕镇mod的西班牙语翻译,它需要原始的基调mod才能使翻译发挥扩展功能.",
     "zh_title": "佩利卡诺人民法院"
   },
+  "1856471": {
+    "fingerprint": "acbf51b516cfd626624b5f64caf9ce2af2c838d11e72bd0f50c2d89fe6359475",
+    "method": "argos",
+    "zh_summary": "一个好朋友走进你的农场: 水,收获, 照顾动物和机器, 跟着你进入矿井。",
+    "zh_title": "农场伙伴"
+  },
   "1859509": {
     "fingerprint": "8ed366a622068f58243b33a7f43d18a1c130268ebcc602240bb4107fe8cc5a46",
     "method": "argos",
@@ -8272,6 +8278,12 @@
     "method": "argos",
     "zh_summary": "让你在茶馆里泡茶,在咖啡厂里泡咖啡。让你在商店里任意购买。",
     "zh_title": "功能茶类"
+  },
+  "1875064": {
+    "fingerprint": "210cbd61e3fdb45582d5c8cdb73b0746ad7d2e0295e71f3b6d067680665df929",
+    "method": "argos",
+    "zh_summary": "此模式允许您修改 XP 当执行不同的动作时得到多少赋予它,以及一些视觉细节.",
+    "zh_title": "JP 的分级乘数"
   },
   "290653": {
     "fingerprint": "31221452a848b5f3fed847c8c9483bf8297de85f58c74fffac4c29f13a190457",
