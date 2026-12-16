@@ -8063,6 +8063,12 @@
     "zh_summary": "给农舍盖上毛绒 雕刻核桃 象牙面具 还有老铜",
     "zh_title": "吸血鬼化妆舞会"
   },
+  "1810045": {
+    "fingerprint": "4c528914cca9d5360deda7b1e7fb9356677f07855d15b33146d68fbb887a922d",
+    "method": "argos",
+    "zh_summary": "以自定义的buffs和/或明星质量创建Qi Seasoning的替代品.",
+    "zh_title": "自定义季节"
+  },
   "1813209": {
     "fingerprint": "c6a43f7334724ba78fa6a3452d5c23833301ca1f33a07fda3cd5ca768f36fd39",
     "method": "argos",
@@ -8116,6 +8122,12 @@
     "method": "argos",
     "zh_summary": "取消对鱼缸容量的限制,或者让你设定定制限制,如果那是你的事情。",
     "zh_title": "鱼缸能力"
+  },
+  "1827371": {
+    "fingerprint": "01e9352f691e873ca9c191979fa3e4f5ca9f80cbc25d0a27d600c577244a4e54",
+    "method": "argos",
+    "zh_summary": "让你完全禁用粘液中阿格鲁 或只在它们无法到达玩家时禁用。",
+    "zh_title": "斯利姆·哈克·阿格罗"
   },
   "1836307": {
     "fingerprint": "d65f6fc1d1cf6cbfe1964ccc5c79e26afee64d26f315e8328ef85c12edbece2d",
@@ -8284,6 +8296,18 @@
     "method": "argos",
     "zh_summary": "此模式允许您修改 XP 当执行不同的动作时得到多少赋予它,以及一些视觉细节.",
     "zh_title": "JP 的分级乘数"
+  },
+  "1879158": {
+    "fingerprint": "0e72217d416e155d0b505b80bbdf0c35ac039f39b9c8db8ad088508aaa1d7e27",
+    "method": "argos",
+    "zh_summary": "随时让棱皮粘液产出 让你从它们果冻中 制作出神奇的岩石糖果",
+    "zh_title": "辣椒果冻和糖果"
+  },
+  "1879176": {
+    "fingerprint": "9073f993624f19924946fad947a1a1c1ff838de090df51c6a5c700164c7edbd6",
+    "method": "argos",
+    "zh_summary": "防止你的蹄类做一些不该做的事(如去除稻草人和喷洒器).",
+    "zh_title": "胡同只许"
   },
   "290653": {
     "fingerprint": "31221452a848b5f3fed847c8c9483bf8297de85f58c74fffac4c29f13a190457",
