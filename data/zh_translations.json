@@ -8297,6 +8297,12 @@
     "zh_summary": "此模式允许您修改 XP 当执行不同的动作时得到多少赋予它,以及一些视觉细节.",
     "zh_title": "JP 的分级乘数"
   },
+  "1878429": {
+    "fingerprint": "204114fa7c42d73e164067fdea2c0c670d6eed6adaf44b707ca40ff873c300ef",
+    "method": "argos",
+    "zh_summary": "Joja公司接管了鹈鹕镇,关闭了所有的商店并升级,给农夫留下的只是一台随机胶囊机,以获得他们需要的物品.",
+    "zh_title": "加查河谷"
+  },
   "1879158": {
     "fingerprint": "0e72217d416e155d0b505b80bbdf0c35ac039f39b9c8db8ad088508aaa1d7e27",
     "method": "argos",
@@ -8308,6 +8314,30 @@
     "method": "argos",
     "zh_summary": "防止你的蹄类做一些不该做的事(如去除稻草人和喷洒器).",
     "zh_title": "胡同只许"
+  },
+  "1880703": {
+    "fingerprint": "3c8dbe93eaf304dcb19e3606554b35d97d3ae99604b689fd6ebce198b8fb4c87",
+    "method": "argos",
+    "zh_summary": "让您在多个输出中选择,并在裁剪菜单中看到所有可能的输出.",
+    "zh_title": "裁剪菜单"
+  },
+  "1880709": {
+    "fingerprint": "56e251246597705a9133c66c3ce334395c04598d7e165fe39c42153b6e86baed",
+    "method": "argos",
+    "zh_summary": "让你从社区菜单的胸口拿东西",
+    "zh_title": "从胸口套"
+  },
+  "1880715": {
+    "fingerprint": "82d9b50c3d635dd34c55b989b006ca6b7b1087ee8d9c8cb645b55d5551b0d329",
+    "method": "argos",
+    "zh_summary": "让你在鱼缸里加入壁纸",
+    "zh_title": "鱼缸墙纸"
+  },
+  "1880716": {
+    "fingerprint": "82ad0b7e68ec340562ed31b789641cce1dbc02769ac048b4c234d6b24578654c",
+    "method": "argos",
+    "zh_summary": "让你从玩家身上扔几块瓦片",
+    "zh_title": "可投掷炸弹"
   },
   "290653": {
     "fingerprint": "31221452a848b5f3fed847c8c9483bf8297de85f58c74fffac4c29f13a190457",
