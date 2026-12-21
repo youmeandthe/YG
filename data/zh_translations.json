@@ -8340,10 +8340,10 @@
     "zh_title": "可投掷炸弹"
   },
   "1883334": {
-    "fingerprint": "b1858d9795523ba74023b1ad96efe2415067e90e992ee24c1b359318311079a3",
+    "fingerprint": "731c05e3a76043aef56ff816e2ac514e583fe9c2114ae268836e91cbe3b66c21",
     "method": "argos",
-    "zh_summary": "在景德萨普的悬崖门后面隐藏着洞穴妖精,和他们交朋友,浪漫的沃德拉克或米娜,并赢得宝石蛇偷回来.",
-    "zh_title": "戈布林镇"
+    "zh_summary": "故事扩展与隐藏的妖精村:7个新NPC,2个婚选者,新地区,鱼,动物和节日. 交好洞妖精,夺回被盗宝石.",
+    "zh_title": "扩大Goblin镇"
   },
   "1884319": {
     "fingerprint": "2f4739d4765fa3d51b2d576bc1628d5542faeb6766104dfd174dbda1c433bcc8",
@@ -8392,6 +8392,12 @@
     "method": "argos",
     "zh_summary": "让你的农夫拥有 穿越小树苗和树苗的不可思议的力量",
     "zh_title": "走过小树"
+  },
+  "1888892": {
+    "fingerprint": "3fe12233813cbbf97df8956a11aab3b2e87b1da6597fa4255fcfe7a3335cbd2f",
+    "method": "argos",
+    "zh_summary": "AutoDelve将矿山、骷髅洞和火山邓根的采矿、战斗和物品收集自动化。 你的农民利用背包中的工具和用品探索每一层,找到下一个出口。",
+    "zh_title": "自动删除"
   },
   "290653": {
     "fingerprint": "31221452a848b5f3fed847c8c9483bf8297de85f58c74fffac4c29f13a190457",
