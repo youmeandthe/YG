@@ -8399,6 +8399,18 @@
     "zh_summary": "AutoDelve将矿山、骷髅洞和火山邓根的采矿、战斗和物品收集自动化。 你的农民利用背包中的工具和用品探索每一层,找到下一个出口。",
     "zh_title": "自动删除"
   },
+  "1890897": {
+    "fingerprint": "f5ee93fe4cb18e68df3d6931d32452e9a75abd191672965a25ba9e22e4ed3100",
+    "method": "argos",
+    "zh_summary": "在你的农场里加入一团糖, 加上20个新的食物, 里面有糖果、蛋糕和美味的甜点, 这个模式给Stardew带来更多的乐趣, 美味的食物。",
+    "zh_title": "更多甜点"
+  },
+  "1892138": {
+    "fingerprint": "ec95ddf3fbfc74d1669d48c58435a7c3b4e80e6954c2fa4476b1dabbb22923ac",
+    "method": "argos",
+    "zh_summary": "此模式旨在给角色哈维增加更多深度。 另有10个心脏事件! 试图保持香草友好的氛围。 Tho有时可以读得有点像粉丝 fic 。",
+    "zh_title": "哈维事件扩展"
+  },
   "290653": {
     "fingerprint": "31221452a848b5f3fed847c8c9483bf8297de85f58c74fffac4c29f13a190457",
     "method": "argos",
