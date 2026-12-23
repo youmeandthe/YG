@@ -8400,16 +8400,64 @@
     "zh_title": "自动删除"
   },
   "1890897": {
-    "fingerprint": "f5ee93fe4cb18e68df3d6931d32452e9a75abd191672965a25ba9e22e4ed3100",
+    "fingerprint": "be7e74fb2d565e2b1f9ff6ef521a1c56dca976df1a85a54f985dde31991be32e",
     "method": "argos",
     "zh_summary": "在你的农场里加入一团糖, 加上20个新的食物, 里面有糖果、蛋糕和美味的甜点, 这个模式给Stardew带来更多的乐趣, 美味的食物。",
-    "zh_title": "更多甜点"
+    "zh_title": "更多甜点 - 20个甜点新食品"
   },
   "1892138": {
     "fingerprint": "ec95ddf3fbfc74d1669d48c58435a7c3b4e80e6954c2fa4476b1dabbb22923ac",
     "method": "argos",
     "zh_summary": "此模式旨在给角色哈维增加更多深度。 另有10个心脏事件! 试图保持香草友好的氛围。 Tho有时可以读得有点像粉丝 fic 。",
     "zh_title": "哈维事件扩展"
+  },
+  "1893971": {
+    "fingerprint": "2595f0fb171cf8e207879be3a3767a8e3a82f92145bf1184a177a5eccc688e21",
+    "method": "argos",
+    "zh_summary": "给玩家一个可爱的圣诞帽子",
+    "zh_title": "圣诞帽子"
+  },
+  "1894426": {
+    "fingerprint": "6985f4e55fd49b46cc02d18d2f7f2c142847465a60afd4c02421a2349c273dc8",
+    "method": "argos",
+    "zh_summary": "一种铜果冻模具 能让果冻里的任何东西都活下来 直到果冻在晚上爬向炉子",
+    "zh_title": "摇摆不定"
+  },
+  "1894438": {
+    "fingerprint": "fb88858353c7f4d622d8ec06c5c84f9c3a9218508f6ca0b443394a7e383425f2",
+    "method": "argos",
+    "zh_summary": "医者迫击炮将野生的草药变成坚固的细丝,但云雾的却留下了奇怪的新症状.",
+    "zh_title": "静室"
+  },
+  "1894448": {
+    "fingerprint": "ae1d3063dc290fb51dba678452a6fdaf1dc64b45d85314020fda2f1220ee49c0",
+    "method": "argos",
+    "zh_summary": "从空屋里放茶:倒两杯,一个给你,一个给不在那里的客人.",
+    "zh_title": "缺席杯"
+  },
+  "1894455": {
+    "fingerprint": "5267b777e772e2e9cdd15268ce4235f9ba8ebd38a41fdac53d1f6aa69b319c11",
+    "method": "argos",
+    "zh_summary": "牡蛎床将宝石和矿物包裹在纳克, 有时有些东西包裹在它内部。",
+    "zh_title": "纳克里奖"
+  },
+  "1894465": {
+    "fingerprint": "79ecc4ab24d376f0c6708ecaa749cb34981d6c916cdde97eabd3018d9d5503c5",
+    "method": "argos",
+    "zh_summary": "一个一夜之间自己编织起来的隐形物 带着红色的标志 展示你的农场 在那里会出问题",
+    "zh_title": "扭曲"
+  },
+  "1895663": {
+    "fingerprint": "95d49e44e1118492771d0f939c5f3cdefa3defed8a6169a65b39c17d62e47068",
+    "method": "argos",
+    "zh_summary": "冬季假日扩建星露谷物语:参观极地快车谷,圣诞老人北极,企鹅角,以及30层冰川洞穴.",
+    "zh_title": "冬季车厢"
+  },
+  "1895919": {
+    "fingerprint": "adde69422d3b368ec5a523945ce8da4a39e7d7f8196cb2a0872295009843029b",
+    "method": "argos",
+    "zh_summary": "将沙滩农场沙砖上的树木改为棕榈树.",
+    "zh_title": "海滩农场的棕榈树"
   },
   "290653": {
     "fingerprint": "31221452a848b5f3fed847c8c9483bf8297de85f58c74fffac4c29f13a190457",
