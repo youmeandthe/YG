@@ -8459,6 +8459,42 @@
     "zh_summary": "将沙滩农场沙砖上的树木改为棕榈树.",
     "zh_title": "海滩农场的棕榈树"
   },
+  "1897835": {
+    "fingerprint": "8e0b7595102f99bbb12fb944b62f6242a173c6bdef692d0c05b7460dcfb6f965",
+    "method": "argos",
+    "zh_summary": "一种冬季作物生长在雪中,没有水,花从不开:它向内折叠,永远.",
+    "zh_title": "血压"
+  },
+  "1898079": {
+    "fingerprint": "cd1a37bf638cfaadc57b5664dad3c733f433f0c09fc4685f13d013119a69d1ad",
+    "method": "argos",
+    "zh_summary": "一棵果树,苹果从里面发光 秋天晚上滚到你家",
+    "zh_title": "波美威克,你好吗?"
+  },
+  "1898239": {
+    "fingerprint": "6e142426dba2bc5feeb94e5f9276dac5736c07097831be92a1c48f3115b903de",
+    "method": "argos",
+    "zh_summary": "一些大地测量不是空的,一个小石英生物睡在里面,它咀嚼木头.",
+    "zh_title": "谷歌游戏"
+  },
+  "1898248": {
+    "fingerprint": "6b9a8cb3d6b6a90ad213c4bc264db163a0923e742ed74bba6a958b464e975787",
+    "method": "argos",
+    "zh_summary": "一根老铜棒,在恶劣天气中画出无声的绿色螺栓,在它的底部留下活的火花.",
+    "zh_title": "罢工"
+  },
+  "1898469": {
+    "fingerprint": "c29a150f7cae31713964b834e2f5358c03973c1f22faa6413389709714929668",
+    "method": "argos",
+    "zh_summary": "将岭边村的纹理翻译为德语.",
+    "zh_title": "德国RSV 纹理"
+  },
+  "1899332": {
+    "fingerprint": "23e8aa1ca335bd1d45fc1409eed3abd53b1c3b94737692957b8223c9d7ffb228",
+    "method": "argos",
+    "zh_summary": "山湖中两条新鱼在下雨的夜晚,它们的鱼鳍长得像手,然后拉回去.",
+    "zh_title": "反弹"
+  },
   "290653": {
     "fingerprint": "31221452a848b5f3fed847c8c9483bf8297de85f58c74fffac4c29f13a190457",
     "method": "argos",
@@ -9060,10 +9096,10 @@
     "zh_title": "空间中心"
   },
   "867189": {
-    "fingerprint": "504ae8418f817552dd34d091d4f496d38a515751a598b17c2a16b9863d890a40",
+    "fingerprint": "7f3d179e1ab6291d4af1268d164f43490acacc563daf4e8b54efd50cca80775f",
     "method": "argos",
-    "zh_summary": "这个 Mod旨在给角色Penny增加更深的深度。 另有十多起心脏事件! 我试图保持这个mod lore/ stardew的友好性 。",
-    "zh_title": "更多佩妮心脏事件"
+    "zh_summary": "这个 Mod旨在给角色Penny增加更多深度。 新增十多个心脏事件! 我试图保持这个mod lore/ stardew的友好性 。",
+    "zh_title": "Penny 活动扩展"
   },
   "867388": {
     "fingerprint": "4a73adb50a8562d84f2ee945e7b802300694dd7cae40d385534216bbab4791fc",
