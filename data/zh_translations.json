@@ -8495,6 +8495,48 @@
     "zh_summary": "山湖中两条新鱼在下雨的夜晚,它们的鱼鳍长得像手,然后拉回去.",
     "zh_title": "反弹"
   },
+  "1900992": {
+    "fingerprint": "3c579779f1ec3485be1e220bd4ad7e2522cda9271022e4d9e58965c6aa335606",
+    "method": "argos",
+    "zh_summary": "把你的靴子涂上12个哥特颜色 保持他们的防御和免疫力",
+    "zh_title": "全球之声的Cobler座椅"
+  },
+  "1901624": {
+    "fingerprint": "6e1e0c15eb34ae5f264bdb931c88ee0e08438c3fa15d9b6cf117df050739554a",
+    "method": "argos",
+    "zh_summary": "将星露谷物语扩展的纹理被翻译为德文.",
+    "zh_title": "德国 SVE 纹理"
+  },
+  "1902565": {
+    "fingerprint": "bdb2a01a6d440493b5863d7f9f0f16d00f6f5099076df42565ed28ea7705e737",
+    "method": "argos",
+    "zh_summary": "这是一个Content Patchermod,它修改了modpack\"Pokehaan Dew It All\"的主菜单.",
+    "zh_title": "[CP] Pokehaan Dew It all - 主菜单"
+  },
+  "1903660": {
+    "fingerprint": "4e5b15ce1993dff80af34d3cb30caa0a22ea0a483988d1c0a66ca5cb903ab1b0",
+    "method": "argos",
+    "zh_summary": "税、售价和债务 都与你农场的丰富程度相适应, 再加上更难的怪物。它使游戏在一年之后成为挑战。",
+    "zh_title": "硬模式经济"
+  },
+  "1904429": {
+    "fingerprint": "801c3e32c422c501219691f8c2ae4e657e373d1392cfec354abd2c0e977633c8",
+    "method": "argos",
+    "zh_summary": "市长办公室发出驱逐通知的村民们 稍后再邀请他们回来,你省下的钱没有被删除",
+    "zh_title": "村民流亡"
+  },
+  "1904433": {
+    "fingerprint": "9b2878eceee5f6846f9153f77054775766ae53630334330bb422709f020e1793",
+    "method": "argos",
+    "zh_summary": "你配偶保留了旧工作,婚后闲逛和朋友,然后晚上回家告诉你这件事.",
+    "zh_title": "配偶保持常规"
+  },
+  "1905006": {
+    "fingerprint": "e7b1020f2c6c5a95033f605c877e7dd7b46b22d73e607f8332fa05e7cc846746",
+    "method": "argos",
+    "zh_summary": "耕作时学习语言:项目、工具和菜单名称一次切换几个",
+    "zh_title": "Sprekka Core - 在您玩游戏时学习语言"
+  },
   "290653": {
     "fingerprint": "31221452a848b5f3fed847c8c9483bf8297de85f58c74fffac4c29f13a190457",
     "method": "argos",
