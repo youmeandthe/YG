@@ -8202,9 +8202,9 @@
     "zh_title": "皮埃尔·塞尔斯喷泉"
   },
   "1863744": {
-    "fingerprint": "f93a6d5c25b7cdc5b061ba1e5331d86e10a365863a86a7531310ba473cb4475f",
+    "fingerprint": "ff928a5426dae1f44582758e6bdfc909d4597bb27995b4ff826e930692a5a59f",
     "method": "argos",
-    "zh_summary": "翻译出游戏的德文译出并改进了已译出的内容.",
+    "zh_summary": "ubersetzt texturen, die im deutschen Spiel noch englisch sind, und 动词贝雷特语 übersetzte. 中国植物物种信息数据库.",
     "zh_title": "更多德国纹理"
   },
   "1864322": {
@@ -8484,9 +8484,9 @@
     "zh_title": "罢工"
   },
   "1898469": {
-    "fingerprint": "c29a150f7cae31713964b834e2f5358c03973c1f22faa6413389709714929668",
+    "fingerprint": "09f4eca63630aa4bed86fad3c2d935812999530927256b02285f13c9eb1cb0e8",
     "method": "argos",
-    "zh_summary": "将岭边村的纹理翻译为德语.",
+    "zh_summary": "乌伯塞特特死 特鲁伦冯岭边村 ins Deutsche.",
     "zh_title": "德国RSV 纹理"
   },
   "1899332": {
@@ -8502,10 +8502,16 @@
     "zh_title": "全球之声的Cobler座椅"
   },
   "1901624": {
-    "fingerprint": "6e1e0c15eb34ae5f264bdb931c88ee0e08438c3fa15d9b6cf117df050739554a",
+    "fingerprint": "46de3cbf0a1dd7b354788e773ba85f3d985a64c25865e599e5764c6939f3edfc",
     "method": "argos",
-    "zh_summary": "将星露谷物语扩展的纹理被翻译为德文.",
+    "zh_summary": "übersetzt die Texturen von 星露谷物语扩展 ins Deutsch. 中国植物物种信息数据库.",
     "zh_title": "德国 SVE 纹理"
+  },
+  "1902553": {
+    "fingerprint": "cd47da14644d242fd28b7c00f63131605434ff8eca7eecad07eb71bb08d7ce67",
+    "method": "argos",
+    "zh_summary": "Pokehaan Dew It all 结合了Pokehaan Dew的捕生物冒险与Dow It All的大规模实验世界。捕捉、训练、战斗和探索星露谷物语 新的NPC,地点、动物、事件等等。",
+    "zh_title": "普克哈恩 杜尔"
   },
   "1902565": {
     "fingerprint": "bdb2a01a6d440493b5863d7f9f0f16d00f6f5099076df42565ed28ea7705e737",
