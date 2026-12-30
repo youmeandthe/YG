@@ -8549,6 +8549,30 @@
     "zh_summary": "让您将4个同类的手动站台转换成一个大版本,接收并输出出8x小版本.",
     "zh_title": "大型手工艺品"
   },
+  "1915668": {
+    "fingerprint": "8a07f02e9e2676c9b025b15f4b5347ee49c409f76bbc7d5da957610ef1fa56fb",
+    "method": "argos",
+    "zh_summary": "在技能标签中浏览 XP,专业和级别奖励,支持定制技能和10级以上.",
+    "zh_title": "谷技能"
+  },
+  "1915669": {
+    "fingerprint": "22c6c9e7d0c5371de84bd40afc7298bb2e0f799fa4123c1f2da6619714eb23ba",
+    "method": "argos",
+    "zh_summary": "将采矿业扩大到20级,在珠宝店做珠宝,将矿石磨成灰,提高冶炼产量。",
+    "zh_title": "错误行"
+  },
+  "1915824": {
+    "fingerprint": "569fa541f46a20b027dfaf6bcaacd7f8d73456536f1c97b5199502b0e90a5f39",
+    "method": "argos",
+    "zh_summary": "这是新版(Antique)办公桌的彩色版本,其中增加了20+个更柔和的办公桌",
+    "zh_title": "(Antique)办公桌"
+  },
+  "1915968": {
+    "fingerprint": "bc581776778e94b54cdbd42dfaeefd2347730f10b5a8ca2bdf4cbc56e3aa5ee1",
+    "method": "argos",
+    "zh_summary": "五套颜色阻隔组合",
+    "zh_title": "[FS] 奥里亚多的服装包 0031"
+  },
   "290653": {
     "fingerprint": "31221452a848b5f3fed847c8c9483bf8297de85f58c74fffac4c29f13a190457",
     "method": "argos",
