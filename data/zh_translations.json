@@ -8039,6 +8039,12 @@
     "zh_summary": "星滴沙隆下方的赌场:21:00,德克萨斯州与村民们握着',插槽,轮盘,鸡赛,骰子,高低,一轮财富和夜乐.",
     "zh_title": "星空赌场"
   },
+  "1795723": {
+    "fingerprint": "d2af8ae36d5bae8a0b3705d78682908bd43b3391486ed5de8814bdcae57304a9",
+    "method": "argos",
+    "zh_summary": "很多楼层,更多的东西",
+    "zh_title": "多氟温室"
+  },
   "1796336": {
     "fingerprint": "cca8352506adc206f7999b39592692b351fe3c6ced4178f2018c315acfaa2935",
     "method": "argos",
@@ -8572,6 +8578,12 @@
     "method": "argos",
     "zh_summary": "五套颜色阻隔组合",
     "zh_title": "[FS] 奥里亚多的服装包 0031"
+  },
+  "1916535": {
+    "fingerprint": "fc494a3844ab113a2a69c53c9adb1eb22a394611612bf82b05ef2ef113e39cda",
+    "method": "argos",
+    "zh_summary": "在地图上显示NPC头,这样您可以在需要时找到.",
+    "zh_title": "Npc 地图头"
   },
   "290653": {
     "fingerprint": "31221452a848b5f3fed847c8c9483bf8297de85f58c74fffac4c29f13a190457",
